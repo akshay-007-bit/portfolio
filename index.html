@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>akshay@uowd ~ portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="blob blob-1"></div>
+<div class="blob blob-2"></div>
+
+<div class="layout">
+
+  <aside class="sidebar">
+    <div class="sidebar-inner">
+    <div class="float float-slow" style="will-change:transform;">
+    <div class="term-window" id="termWindow">
+      <div class="term-bar">
+        <div class="term-bar-left">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="title">AI & Big Data @ UOWD</span>
+        </div>
+        <div class="status-badge">
+          <div class="status-dot" id="statusDot"></div>
+          <span id="statusText">NOW BOARDING</span>
+        </div>
+      </div>
+      <div class="term-body">
+        <div class="term-line"><span class="prompt">➜</span> <span class="path">~</span> whoami</div>
+        <h1 class="decode" id="decodeText">Akshay Anand</h1>
+        <p class="sub">AI &amp; Big Data student at UOWD. I like taking systems apart — ciphers, codebases, group projects — and putting them back together properly.</p>
+        <div class="hero-links">
+          <a href="https://github.com/akshay-007-bit" target="_blank" rel="noopener" class="btn primary">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:-2px; margin-right:6px;"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.75 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 2.9-.39c.98 0 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.24 2.75.12 3.04.74.8 1.18 1.83 1.18 3.09 0 4.43-2.7 5.4-5.27 5.69.42.36.78 1.07.78 2.15 0 1.56-.01 2.81-.01 3.19 0 .31.21.66.79.55A10.53 10.53 0 0 0 23.5 12c0-6.27-5.23-11.5-11.5-11.5Z"/></svg>GitHub
+          </a>
+          <a href="https://www.linkedin.com/in/007-akshay/" target="_blank" rel="noopener" class="btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:-2px; margin-right:6px;"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.61 0 4.28 2.38 4.28 5.47v6.27ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>LinkedIn
+          </a>
+<!--          <a href="resume.pdf" target="_blank" rel="noopener" class="btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:-2px; margin-right:6px;"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Zm0 2.5L18.5 9H14V4.5ZM8 12h8v1.5H8V12Zm0 3h8v1.5H8V15Zm0 3h5v1.5H8V18Z"/></svg>Resume
+          </a>
+-->
+        </div>
+      </div>
+    </div>
+    </div>
+
+    <div class="board float float-slow float-delay-1" id="board">
+      <div class="board-head">
+        <span class="board-head-title">✈ LOGBOOK</span>
+        <span class="board-head-time" id="boardTime">--:--:--</span>
+      </div>
+      <div class="board-row">
+        <span class="board-label">01</span>
+        <span class="flap-field dest" data-text="UOWD DUBAI"></span>
+        <span class="flap-field status" data-text="EN ROUTE"></span>
+      </div>
+      <div class="board-row">
+        <span class="board-label">02</span>
+        <span class="flap-field dest" data-text="AI AND BIG DATA"></span>
+        <span class="flap-field status" data-text="ON TIME"></span>
+      </div>
+      <div class="board-row">
+        <span class="board-label">03</span>
+        <span class="flap-field dest" data-text="PROJECTS"></span>
+        <span class="flap-field status" data-text="BOARDING"></span>
+      </div>
+    </div>
+
+    </div>
+  </aside>
+
+  <main class="main">
+
+<nav class="dock" id="dock">
+  <a href="#about" class="dock-item active" data-label="About">
+    <span class="dock-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
+    <span class="dock-tip">About</span>
+  </a>
+  <a href="#experience" class="dock-item" data-label="Experience">
+    <span class="dock-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span>
+    <span class="dock-tip">Experience</span>
+  </a>
+  <a href="#education" class="dock-item" data-label="Education">
+    <span class="dock-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5"/></svg></span>
+    <span class="dock-tip">Education</span>
+  </a>
+  <a href="#certifications" class="dock-item" data-label="Certifications">
+    <span class="dock-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M9 14.5 7 22l5-3 5 3-2-7.5"/></svg></span>
+    <span class="dock-tip">Certifications</span>
+  </a>
+  <a href="#stack" class="dock-item" data-label="Stack">
+    <span class="dock-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg></span>
+    <span class="dock-tip">Stack</span>
+  </a>
+  <a href="#projects" class="dock-item" data-label="Work">
+    <span class="dock-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 3h8a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z"/></svg></span>
+    <span class="dock-tip">Work</span>
+  </a>
+  <a href="#contact" class="dock-item" data-label="Ping">
+    <span class="dock-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z" opacity="0"/><path d="m22 6-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg></span>
+    <span class="dock-tip">Ping</span>
+  </a>
+</nav>
+
+<section id="about">
+  <div class="wrap">
+    <div class="contact-eyebrow"><span class="eyebrow-line"></span> about.md</div>
+    <div class="about-grid">
+      <div class="about-text reveal glass-card float float-slow">
+        <p>I'm studying <strong>AI &amp; Big Data</strong> at the University of Wollongong in Dubai. I like taking systems apart — ciphers, codebases, group projects — and putting them back together properly.</p>
+        <p>For fun, I explore cryptography and historical computation — I've built an Enigma & Bombe simulator to understand how WWII codebreaking actually worked. In group work, I'm usually the one pulling everyone's pieces into a final, working submission.</p>
+        <p>I'm also into applied data analysis — open datasets, dashboards, and tools like Power BI.</p>
+      </div>
+      <div class="kv reveal glass-card float float-slow float-delay-2">
+        <div><span>focus</span><span>AI &amp; Big Data</span></div>
+        <div><span>institution</span><span>UOWD</span></div>
+        <div><span>interests</span><span>Crypto, Data Viz</span></div>
+        <div><span>tools</span><span>C++, Python, Power BI</span></div>
+        <div><span>team_role</span><span>Editor / Integrator</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="contact-eyebrow"><span class="eyebrow-line"></span> experience.log</div>
+    <div class="experience">
+      <div class="exp-entry reveal">
+        <div class="exp-head">
+          <span class="exp-role">Data Science Intern</span>
+          <span class="exp-period">July 2026 — Present</span>
+        </div>
+        <div class="exp-org">Rocky Real Estate Brokerage LLC</div>
+        <ul>
+          <li>Collecting and cleaning real estate data for reporting and analysis</li>
+          <li>Building dashboards from Dubai Land Department (DLD) data using Power BI</li>
+          <li>Automating reporting workflows in Python</li>
+        </ul>
+      </div>
+      <div class="exp-entry reveal">
+        <div class="exp-head">
+          <span class="exp-role">Student Body President</span>
+          <span class="exp-period">July 2024 — July 2025</span>
+        </div>
+        <div class="exp-org">Delta English School</div>
+        <ul>
+          <li>Represented 100+ students as primary liaison between student body and school administration</li>
+          <li>Led a 12-member Student Council in planning and executing school-wide events from proposal to delivery</li>
+          <li>Facilitated student-administration communication, resolving raised issues within designated timelines</li>
+          <li>Supported diversity initiatives and encouraged collaborative student-led projects across the school</li>
+          <li>Runner-Up at COMMCLAVE '24 Hot Seat Strategic PR Competition — demonstrated rapid strategic thinking and confident communication under pressure (Nov 2024)</li>
+          <li>Graduated as Delta Scholar with Highest Honors in the same year — top 2% academically, Gold Honor Cord awarded</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <div class="contact-eyebrow"><span class="eyebrow-line"></span> education.md</div>
+    <div class="education">
+      <div class="edu-entry reveal">
+        <div>
+          <div class="edu-degree">Bachelor of Science ( AI &amp; Big Data )</div>
+          <div class="edu-school">University of Wollongong in Dubai</div>
+          <div class="edu-detail">- Key coursework: Python Programming, Database Management Systems, Networks & Communications, Cybersecurity Fundamentals, Object Oriented Design, System Analysis</div>
+          <div class="edu-detail">- Network Designer on CSIT127 enterprise network project — 3-tier topology, 7-VLAN architecture, VLSM addressing, Cisco Packet Tracer simulation</div>
+          <div class="edu-detail">- System Analyst on CSIT114 EduSecure project — AI-based exam proctoring system; delivered FURPS+ analysis and full UML artefacts</div>
+          <div class="edu-detail">- Contributed to Sirocco Cloud (CSIT128) — a multi-page web application for a fictional GCC cloud company, built with HTML, CSS, JavaScript, Node.js, and MySQL</div>
+        </div>
+        <span class="edu-period">2025 — Present</span>
+      </div>
+      <div class="edu-entry reveal">
+        <div>
+          <div class="edu-degree">High School Diploma</div>
+          <div class="edu-school">Delta English School</div>
+          <div class="edu-detail"> - High School Diploma — Mathematics, Physics, Business, Computer Science & English</div>
+          <div class="edu-detail"> - Delta Scholar with Highest Honors — top 2% of graduating cohort, Gold Honor Cord awarded at Honors Day (Jun 2024)</div>
+          <div class="edu-detail"> - Runner-Up, Hot Seat Strategic PR Competition at COMMCLAVE '24 (Nov 2024)</div>
+          <div class="edu-detail"> - Served as Student Body President while maintaining top-2% academic standing</div>
+        </div>
+        <span class="edu-period">2023 — 2025</span>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="certifications">
+  <div class="wrap">
+    <div class="contact-eyebrow"><span class="eyebrow-line"></span> certifications.log</div>
+
+    <div class="cert-group">
+      <div class="cert-issuer">
+        <span class="issuer-name">IBM</span>
+        <span class="issuer-count">8</span>
+      </div>
+      <div class="cert-grid" style="--cert-color:#1E6FFF;">
+        <div class="cert-card reveal"><div class="cert-title">Artificial Intelligence Fundamentals</div></div>
+        <div class="cert-card reveal"><div class="cert-title">Big Data Foundations — Level 1</div></div>
+        <div class="cert-card reveal"><div class="cert-title">Big Data Foundations — Level 2</div></div>
+        <div class="cert-card reveal"><div class="cert-title">Statistics 101</div></div>
+        <div class="cert-card reveal"><div class="cert-title">Data Privacy Fundamentals</div></div>
+        <div class="cert-card reveal"><div class="cert-title">Project Management Fundamentals</div></div>
+        <div class="cert-card reveal"><div class="cert-title">Enterprise Design Thinking Practitioner</div></div>
+        <div class="cert-card reveal"><div class="cert-title">Working in a Digital World: Professional Skills</div></div>
+      </div>
+    </div>
+
+    <div class="cert-group">
+      <div class="cert-issuer">
+        <span class="issuer-name">HARVARD UNIVERSITY</span>
+        <span class="issuer-count">1</span>
+      </div>
+      <div class="cert-grid" style="--cert-color:#A51C30;">
+        <div class="cert-card reveal"><div class="cert-title">CS50: Introduction to Programming with Python</div></div>
+      </div>
+    </div>
+
+    <div class="cert-group">
+      <div class="cert-issuer">
+        <span class="issuer-name">AWS</span>
+        <span class="issuer-count">1</span>
+      </div>
+      <div class="cert-grid" style="--cert-color:#FF9900;">
+        <div class="cert-card reveal"><div class="cert-title">Foundations of Prompt Engineering</div></div>
+      </div>
+    </div>
+
+    <div class="cert-group">
+      <div class="cert-issuer">
+        <span class="issuer-name">CISCO NETWORKING ACADEMY</span>
+        <span class="issuer-count">5</span>
+      </div>
+      <div class="cert-grid" style="--cert-color:#00BBFF;">
+        <div class="cert-card reveal"><div class="cert-title">Introduction to Cybersecurity</div></div>
+        <div class="cert-card reveal"><div class="cert-title">Introduction to Modern AI</div></div>
+        <div class="cert-card reveal"><div class="cert-title">Introduction to Data Science</div></div>
+        <div class="cert-card reveal"><div class="cert-title">Python Essentials 1</div></div>
+        <div class="cert-card reveal"><div class="cert-title">Introduction to Greenhouse Gas Accounting for IT</div></div>
+      </div>
+    </div>
+
+    <a href="https://www.linkedin.com/in/007-akshay/details/certifications/" target="_blank" rel="noopener" class="cert-more-link reveal">
+      <span class="cert-more-title">+ 25 more certifications</span>
+      <span class="cert-more-sub">Anthropic, MongoDB, Kaggle, Microsoft, McKinsey, Forage and others — full list on LinkedIn</span>
+      <span class="arrow">→</span>
+    </a>
+
+  </div>
+</section>
+
+<section id="stack">
+  <div class="wrap">
+    <div class="contact-eyebrow"><span class="eyebrow-line"></span> stack.yml</div>
+    <div class="stack-group">
+      <div class="stack-label">LANGUAGES</div>
+      <div class="stack-pills">
+        <span class="pill">Python</span><span class="pill">C++</span>
+        <span class="pill">JavaScript</span><span class="pill">SQL</span>
+      </div>
+    </div>
+    <div class="stack-group">
+      <div class="stack-label">WEB &amp; BACKEND</div>
+      <div class="stack-pills">
+        <span class="pill">HTML/CSS</span><span class="pill">Node.js</span>
+        <span class="pill">MySQL</span>
+      </div>
+    </div>
+    <div class="stack-group">
+      <div class="stack-label">DATA &amp; ANALYTICS</div>
+      <div class="stack-pills">
+        <span class="pill">Power BI</span><span class="pill">Excel</span>
+        <span class="pill">Tableau</span><span class="pill">SQLite</span>
+      </div>
+    </div>
+    <div class="stack-group">
+      <div class="stack-label">NETWORKING</div>
+      <div class="stack-pills">
+        <span class="pill">Cisco Packet Tracer</span><span class="pill">VLANs</span>
+        <span class="pill">VLSM</span><span class="pill">ACLs</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="contact-eyebrow"><span class="eyebrow-line"></span> projects.json</div>
+    <div class="projects">
+      <a href="projects/sirocco-cloud.html" class="project reveal float float-delay-2">
+        <div class="file">🌐 sirocco_cloud</div>
+        <h3>Sirocco Cloud (CSIT128)</h3>
+        <p>A multi-page web application for a fictional GCC cloud company, built with a 4-person team.</p>
+        <div class="tags"><span class="tag">HTML/CSS</span><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">MySQL</span></div>
+      </a>
+      <a href="projects/network-design.html" class="project reveal float">
+        <div class="file">🛜 network_design</div>
+        <h3>Enterprise Network Design (CSIT127)</h3>
+        <p>A 3-tier network topology for a University PhD Wing, designed as Network Designer on the project team — 7-VLAN architecture with VLSM addressing and ACLs, simulated in Cisco Packet Tracer.</p>
+        <div class="tags"><span class="tag">Networking</span><span class="tag">Cisco Packet Tracer</span></div>
+      </a>
+      <a href="projects/edusecure.html" class="project reveal float float-delay-3">
+        <div class="file">📄 edusecure</div>
+        <h3>EduSecure (CSIT114)</h3>
+        <p>Modeled a hypothetical AI-based exam management system for CSIT114, with a full FURPS+, UML, and PESTEL analysis suite.</p>
+        <div class="tags"><span class="tag">Systems Analysis</span><span class="tag">UML</span><span class="tag">Agile</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-eyebrow"><span class="eyebrow-line"></span> contact.md</div>
+    <h2 class="contact-heading">Get in touch</h2>
+    <div class="glass-card reveal contact-simple">
+      <p>Open to internship opportunities and interesting projects.</p>
+      <a href="mailto:akshayanand_007@outlook.com" class="contact-email-link">akshayanand_007@outlook.com <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">"Turning data into intelligence, one model at a time."</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

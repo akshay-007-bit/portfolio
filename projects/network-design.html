@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enterprise Network Design — akshay@uowd</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<div class="blob blob-1"></div>
+<div class="blob blob-2"></div>
+<div class="detail-wrap">
+  <a href="../index.html#projects" class="back-link">← back to projects</a>
+
+  <div class="glass-card reveal in">
+    <div class="detail-title">Enterprise Network Design</div>
+    <div class="detail-sub">CSIT127 Networks &amp; Communications · Winter 2026 · Network Design Lead</div>
+
+    <div class="detail-image" style="margin:20px 0 24px; text-align:center;">
+      <img src="../images/network.png" alt="Full Cisco Packet Tracer network topology diagram" style="max-width:100%; width:auto; max-height:420px; height:auto; border-radius:12px; object-fit:contain; display:inline-block;">
+    </div>
+
+    <div class="tags" style="margin-bottom:24px;">
+      <span class="tag">Networking</span><span class="tag">Cisco Packet Tracer</span><span class="tag">VLANs</span><span class="tag">ACLs</span>
+    </div>
+    
+    <div class="detail-body">
+      <h3>The brief</h3>
+      <p>Design and simulate a secure network for a fictional client — the PhD Wing at Elite Global University. On paper it's one building, but it works like several separate organizations sharing a roof: a research lab, a faculty department, IT admin, Finance, HR, and a small web-hosting VLAN, all with different access needs. The university also wanted guest WiFi that couldn't touch anything internal. Everything had to be built and tested in Cisco Packet Tracer, in a team of five.</p>
+      <p>My role was network design lead: overall project planning, picking the topology, and working out the VLAN architecture and IP addressing scheme. I chose a three-tier model (Core, Distribution, Access) instead of something flatter, mainly because it keeps a fault contained to one access switch, and gives the team a single place — the Core Layer 3 switch — to enforce all the routing and security rules instead of spreading them everywhere.</p>
+
+    <div class="detail-image" style="margin:20px 0 24px; text-align:center;">
+      <img src="../images/network-topology.png" alt="Full Cisco Packet Tracer network topology diagram" style="max-width:100%; width:auto; max-height:420px; height:auto; border-radius:12px; object-fit:contain; display:inline-block;">
+    </div>
+
+      <h3>What I built</h3>
+      <p>The core of the design is 7 VLANs — PhD Lab, Faculty, Admin IT, a small web-hosting VLAN, Finance, HR, and Guests — so nobody can see another department's traffic by default. I worked out the addressing for all of them from a single 172.16.0.0/16 block, using bigger /24 subnets for departments with more people and tighter /27s for smaller ones, so we weren't wasting IP space.</p>
+      <p>On top of the VLAN structure, the team built 5 extended ACLs on the Core switch (one teammate's piece) that actually enforce the access rules — PhD researchers can't reach Finance or HR at all, but IT Admin can reach everyone for management. DHCP hands out addresses automatically per VLAN, and two separate WPA2 SSIDs (PhD_Secure and Guest_WiFi) keep the wireless side just as segmented as the wired side.</p>
+
+      <h3>A challenge</h3>
+      <p>Packet Tracer fought us a bit. Its Cloud object, which simulates a real ISP connection, doesn't fully cooperate — so even though our edge router and NAT setup were correct, we couldn't get a clean end-to-end check of internet access the way we could verify everything else. We also learned the hard way that Packet Tracer won't save ACLs unless you run <code>copy running-config startup-config</code> after configuring them — lost one to that before we caught it.</p>
+
+      <h3>Stack</h3>
+      <ul>
+        <li>Cisco Packet Tracer — full build, cabling, and simulation environment</li>
+        <li>VLANs — Layer 2 segmentation across 7 VLANs</li>
+        <li>VLSM — efficient IP address allocation from a single /16 block</li>
+        <li>Extended ACLs — Layer 3 access control enforced at the Core switch</li>
+        <li>WPA2 wireless — separate SSIDs for staff and guests</li>
+      </ul>
+    </div>
+  </div>
+</div>
+<script src="../script.js"></script>
+</body>
+</html>

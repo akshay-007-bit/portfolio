@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sirocco Cloud — akshay@uowd</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<div class="blob blob-1"></div>
+<div class="blob blob-2"></div>
+<div class="detail-wrap">
+  <a href="../index.html#projects" class="back-link">← back to projects</a>
+
+  <div class="glass-card reveal in">
+    <div class="detail-title">Sirocco Cloud</div>
+    <div class="detail-sub">CSIT128 Introduction to Web Technology · Group Project</div>
+
+    <div class="detail-image" style="margin:20px 0 24px; text-align:center;">
+      <img src="../images/sirocco.png" alt="Sirocco Cloud" style="max-width:100%; width:auto; max-height:420px; height:auto; border-radius:12px; object-fit:contain; display:inline-block;">
+    </div>
+
+    <div class="tags" style="margin-bottom:24px;">
+      <span class="tag">HTML/CSS</span><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">MySQL</span>
+    </div>
+    
+    <div class="detail-body">
+      <h3>The brief</h3>
+      <p>Build a multi-page company site — the kind a real business would use to introduce itself, list services, and let visitors get in touch — for a company we made up ourselves. We went with Sirocco Cloud: a cloud, cybersecurity, and DevOps provider "based" in Dubai Internet City, serving the GCC market. Four of us, four weeks.</p>
+      <p>The catch: we were told to only use what the course had actually taught us, nothing outside of it. No Express, no <code>fetch()</code>, no npm packages we hadn't covered in class. Just Node's raw <code>http</code> module, callback-style MySQL2, and vanilla JavaScript with <code>XMLHttpRequest</code>. Sounds restrictive, but it forced us to understand what frameworks like Express are actually doing under the hood.</p>
+
+      <h3>What I built</h3>
+      <p>My piece was the Contact page — the forms for enquiries and comments, the client-side validation in <code>validation.js</code>, and the AJAX functions (<code>postComment</code>, <code>postEnquiry</code>) that send data to the server without reloading the page. Since we couldn't use <code>fetch()</code>, I had to hand-roll the <code>XMLHttpRequest</code> boilerplate myself — <code>onreadystatechange</code>, checking <code>readyState</code> and <code>status</code>, setting request headers manually.</p>
+
+    <div class="detail-image" style="margin:20px 0 24px; text-align:center;">
+      <img src="../images/Sirocco Cloud Home.png" alt="Sirocco Cloud homepage screenshot" style="max-width:100%; width:auto; max-height:420px; height:auto; border-radius:12px; object-fit:contain; display:inline-block;">
+    </div>
+
+      <h3>A challenge</h3>
+      <p>Getting four people's code to look and feel consistent was harder than we expected — naming conventions and comment style drift fast when everyone's working on their own section. We spent time near the end fixing that up so the whole thing reads like one project instead of four stitched-together pieces.</p>
+
+      <div class="detail-image" style="margin:20px 0 24px; text-align:center;">
+      <img src="../images/Sirocco Cloud Code.png" alt="Sirocco Cloud homepage code" style="max-width:100%; width:auto; max-height:420px; height:auto; border-radius:12px; object-fit:contain; display:inline-block;">
+    </div>
+
+      <h3>Stack</h3>
+      <ul>
+        <li>HTML/CSS — front-end structure and styling</li>
+        <li>JavaScript — client-side interactivity via XMLHttpRequest</li>
+        <li>Node.js — backend server using the core <code>http</code> module</li>
+        <li>MySQL — database layer via callback-style MySQL2</li>
+      </ul>
+    </div>
+  </div>
+</div>
+<script src="../script.js"></script>
+</body>
+</html>
