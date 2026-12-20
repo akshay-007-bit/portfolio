@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduConnect — akshay@uowd</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<div class="blob blob-1"></div>
+<div class="blob blob-2"></div>
+<div class="detail-wrap">
+  <a href="../index.html#projects" class="back-link">← back to projects</a>
+
+  <div class="glass-card reveal in">
+    <div class="detail-title">EduConnect: Privacy-First GenAI Student Support</div>
+    <div class="detail-sub">CSIT205 Generative AI · Group Project (team of 5) · Sep 2026 – Dec 2026</div>
+
+    <div class="detail-image" style="margin:20px 0 24px; text-align:center;">
+      <img src="../images/EduConnect.png" alt="EduConnect" style="max-width:100%; width:auto; max-height:420px; height:auto; border-radius:12px; object-fit:contain; display:inline-block;">
+    </div>
+
+    <div class="tags" style="margin-bottom:24px;">
+      <span class="tag">Generative AI</span><span class="tag">Microsoft Azure</span><span class="tag">RAG</span><span class="tag">Data Privacy</span><span class="tag">Figma</span>
+    </div>
+
+    <div class="detail-body">
+      <h3>The brief</h3>
+      <p>For CSIT205, our group wrote a business case and built a Figma prototype for a fictional client, EduConnect Solutions. Their support staff keep answering the same questions about enrolment, timetables and learning materials, and replies get slow at busy times. Management wanted AI help, but was worried about two things: student data leaking to an outside AI tool, and the AI giving confident wrong answers.</p>
+      <p>This was a design exercise. No backend was built, and everything in the prototype is sample data. The brief allowed that, and we say clearly in the report which parts are simulated and what a real build would need.</p>
+
+      <h3>What we proposed</h3>
+      <p>The main idea is a privacy gateway that sits in front of the AI. It uses Microsoft Presidio to find names, IDs and emails in a student's message and swaps them for tokens like [NAME_1] before anything reaches the model. The real values stay in a token store inside EduConnect and are put back into the answer at the end. About 90% of questions are routine and go through this path. The other 10%, such as health issues, complaints and attachments, skip the AI completely and go to a staff member.</p>
+      <p>The architecture runs on Azure: Entra ID for sign-in, Azure AI Foundry for a swappable LLM, and Azure AI Search for retrieval (RAG) so answers come from approved documents and show their source. We also specified three AI agents (a student chat assistant, a Guardian agent that reads the audit log, and a permissions assistant). All three are read-only, and a person approves every action they recommend.</p>
+
+    <div class="detail-image" style="margin:20px 0 24px; text-align:center;">
+      <img src="../images/educonnect-architecture.png" alt="duConnect architecture diagram showing the privacy gateway, RAG search, LLM and read-only AI agents on Microsoft Azure" style="max-width:100%; width:auto; max-height:420px; height:auto; border-radius:12px; object-fit:contain; display:inline-block;">
+    </div>
+
+      <h3>The prototype</h3>
+      <p>The Figma prototype has 10 linked screens. Screens 1 to 5 are the student side: sign-in, asking a question, a routine answer with its source, a view of what the AI actually received (placeholders instead of the name and ID), and a sensitive request being handed to a person. Screens 6 to 10 are the staff and admin side: the case inbox, case detail, audit log, Guardian alert review and access review. I presented and explained the prototype to the class.</p>
+
+      <h3>A challenge</h3>
+      <p>The CTO asked us to "anonymise" messages before sending them to the AI. Our design only pseudonymises, because tokens can be reversed by whoever holds the token store, and Presidio can miss a name. So it is not fully anonymous. We didn't hide this. The report lists it as a limitation, with the mitigations we planned: tests with fake records, sending unsure cases to staff, and never sending sensitive cases to the AI at all.</p>
+
+      <h3>Deliverables</h3>
+      <ul>
+        <li>22-slide business case: problem statement, solution, technical stack, architecture diagram, workflow, use cases, cost estimate, benefits and limitations, ethics and recommendation</li>
+        <li>10-screen Figma prototype covering the student chat, staff case inbox, audit log and Guardian alert review</li>
+        <li>Recommendation to approve an 8 to 12 week pilot on routine questions, not a full rollout</li>
+      </ul>
+
+      <h3>Stack</h3>
+      <ul>
+        <li>Microsoft Azure: AI Foundry, AI Search, Entra ID, App Service, Functions, Key Vault, Monitor</li>
+        <li>Microsoft Presidio: detecting and tokenising personal details</li>
+        <li>Retrieval-Augmented Generation (RAG) and agentic RAG</li>
+        <li>Figma: the clickable prototype</li>
+      </ul>
+    </div>
+  </div>
+</div>
+<script src="../script.js"></script>
+</body>
+</html>
