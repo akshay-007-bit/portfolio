@@ -438,3 +438,5 @@ footer{ padding:28px 0 40px; text-align:right; font-size:11.5px; color:var(--ink
 .detail-body h3{ font-size:14px; color:var(--ink); margin:26px 0 10px; }
 .detail-body ul{ padding-left:20px; margin-bottom:16px; }
 .detail-body li{ color:var(--ink-dim); font-size:13.5px; margin-bottom:8px; max-width:60ch; }
+.project-links{ margin:0 0 24px; }
+.project-links .btn{ text-decoration:none; }

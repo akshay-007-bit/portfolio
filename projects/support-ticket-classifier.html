@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support Ticket Classifier — akshay@uowd</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<div class="blob blob-1"></div>
+<div class="blob blob-2"></div>
+
+<div class="detail-wrap">
+  <a href="../index.html#projects" class="back-link">← back to projects</a>
+
+  <div class="glass-card reveal in">
+    <div class="detail-title">Support Ticket Classifier</div>
+    <div class="detail-sub">Personal Project · Machine learning</div>
+
+    <div class="hero-links project-links">
+      <a href="https://github.com/akshay-007-bit/support-ticket-classifier" target="_blank" rel="noopener" class="btn primary">View on GitHub</a>
+      <a href="https://akshay-007-bit-support-ticket-classifier.streamlit.app/" target="_blank" rel="noopener" class="btn">Try the live demo</a>
+    </div>
+
+    <div class="detail-image" style="margin:20px 0 24px; text-align:center;">
+      <img src="../images/support-ticket-classifier.png" alt="Support Ticket Classifier" style="max-width:100%; width:auto; max-height:420px; height:auto; border-radius:12px; object-fit:contain; display:inline-block;">
+    </div>
+
+    <div class="tags" style="margin-bottom:24px;"><span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">pandas</span><span class="tag">matplotlib</span><span class="tag">Streamlit</span></div>
+
+    <div class="detail-body">
+      <h3>Why I built it</h3>
+      <p>Companies get thousands of support messages every day. Sorting them by topic automatically saves time.</p>
+
+      <h3>The data</h3>
+      <p>Banking77 has about 13,000 customer messages to a bank, labelled with 77 topics. I used 10,003 for training and 3,080 for testing.</p>
+      <p>My first attempt used the Bitext dataset and scored 99.8%, but it is made from templates and gave the wrong topic for messages I typed myself. I switched to Banking77, which is written by real people.</p>
+
+      <h3>How it works</h3>
+      <ul>
+        <li>Turn each message into numbers with TF-IDF</li>
+        <li>Train a Logistic Regression model on the training messages</li>
+        <li>Test it on messages it has never seen</li>
+      </ul>
+
+    <div class="detail-image" style="margin:20px 0 24px; text-align:center;">
+      <img src="../images/support-ticket-app.png" alt="Support Ticket Classifier app" style="max-width:100%; width:auto; max-height:420px; height:auto; border-radius:12px; object-fit:contain; display:inline-block;">
+    </div>
+
+      <h3>Results and mistakes</h3>
+      <p>Test accuracy is 87.7%. Most errors are between near-duplicate topics, such as “why_verify_identity” and “verify_my_identity”.</p>
+
+      <h3>Finding groups without labels</h3>
+      <p>I also used KMeans to group the messages into 8 clusters without the topic labels, then named each one after reading examples. One large, mixed cluster shows that short, vague messages are hard to group.</p>
+
+    <div class="detail-image" style="margin:20px 0 24px; text-align:center;">
+        <img src="../images/support-ticket-clusters.png" alt="Chart of the eight KMeans message clusters" style="max-width:100%; width:auto; max-height:420px; height:auto; border-radius:12px; object-fit:contain; display:inline-block;">
+    </div>
+
+      <h3>What I learned</h3>
+      <ul>
+        <li>A very high score on easy data can still fail on real messages</li>
+        <li>Testing on unseen messages is important</li>
+        <li>Reading the mistakes teaches more than the accuracy number</li>
+        <li>Clustering finds useful groups, but a person has to name them</li>
+      </ul>
+      <p>Dataset: Banking77 by PolyAI, CC BY 4.0.</p>
+    </div>
+  </div>
+</div>
+
+<script src="../script.js"></script>
+</body>
+</html>
