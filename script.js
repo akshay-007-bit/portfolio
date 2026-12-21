@@ -202,7 +202,7 @@ updateActiveSection();
   const dock = document.getElementById('dock');
   if(!dock || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const items = Array.from(dock.querySelectorAll('.dock-item'));
-  const MAX_SCALE = 1.5;
+  const MAX_SCALE = 1.25;
   const SPREAD = 90; // px radius of influence
 
   function magnify(mouseX){
