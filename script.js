@@ -1,5 +1,6 @@
 (function(){
   const el = document.getElementById('decodeText');
+  if(!el) return;
   const target = "Akshay Anand";
   const chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZ!@#$%^&*";
   const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
